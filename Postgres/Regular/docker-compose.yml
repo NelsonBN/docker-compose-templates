@@ -4,7 +4,7 @@ networks:
 
 services:
   postgres:
-    image: postgres:18.6
+    image: postgres:19.0
     container_name: postgres
     restart: always
     ports:
@@ -24,7 +24,7 @@ services:
       retries: 5
 
   pgadmin:
-    image: dpage/pgadmin4:9.19
+    image: dpage/pgadmin4:9.20
     container_name: pgadmin
     restart: always
     ports:
